@@ -1,7 +1,5 @@
 ### Transifex Roles
-Coordinator -  
-Reviewer -  
-Translator -  
+http://docs.transifex.com/faq/#what-are-the-best-crowdsourcing-practices-for-translations 
 
 -----
 ###FAQ
