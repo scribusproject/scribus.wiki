@@ -1,6 +1,6 @@
 ### HowTo Translate
 
-![transifex-pre-translate-dialog](https://cloud.githubusercontent.com/assets/4140247/8549002/e8889768-248d-11e5-9448-dee654993302.png
+![HowTo Translate Scribus](https://cloud.githubusercontent.com/assets/4140247/8549002/e8889768-248d-11e5-9448-dee654993302.png)
 
 ### Transifex Roles
 http://docs.transifex.com/faq/#what-are-the-best-crowdsourcing-practices-for-translations 
