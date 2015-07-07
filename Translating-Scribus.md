@@ -1,7 +1,7 @@
 ### HowTo Translate
-2 ways to translate Scribus:
-1. Using Transifex
-2. Downloading from Transifex in to your favorite translation software and then re-uploading back in to Transifex. See Screenshot below
+2 ways to translate Scribus:  
+1. Using Transifex  
+2. Downloading from Transifex in to your favorite translation software and then re-uploading back in to Transifex. See below
 
 ![HowTo Translate Scribus](https://cloud.githubusercontent.com/assets/4140247/8549002/e8889768-248d-11e5-9448-dee654993302.png)
 
