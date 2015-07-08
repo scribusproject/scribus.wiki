@@ -5,7 +5,12 @@
 
 ![HowTo Translate Scribus](https://cloud.githubusercontent.com/assets/4140247/8549002/e8889768-248d-11e5-9448-dee654993302.png)
 
-### Transifex Roles
+### Important Guidelines for Translation Quality
+* Scribus is Desktop Publishing software with many technical terms and is up to date with industry standards. Please translate those terms correctly.  
+* Please translate the strings literally. Example:
+
+
+### Different Transifex Roles
 http://docs.transifex.com/faq/#what-are-the-best-crowdsourcing-practices-for-translations 
 
 -----
