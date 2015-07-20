@@ -8,6 +8,8 @@
 ### Important Guidelines for Translation Quality
 * Scribus is Desktop Publishing software with many technical terms and is up to date with industry standards. Please translate those terms correctly.  
 * Please translate the strings literally. Example:
+  * Do not add unnecessary newlines 
+  ![remove-newlines](https://cloud.githubusercontent.com/assets/4140247/8778877/e05af634-2ec5-11e5-9b68-488f4b640e3e.gif)
 
 
 ### Different Transifex Roles
